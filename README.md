@@ -5,7 +5,7 @@
 ```mermaid
 flowchart LR
 	cCaller[cCaller]
-	libutilx9.so[libutilx9.so]
+	libutilsx9.so[libutilsx9.so]
 	libxxx.a[libxxx.a]
 	
 	subgraph libxxx.a
@@ -15,7 +15,7 @@ flowchart LR
 		cppHelloWorld_org
 	end
 	
-	cCaller <-.-> libutilx9.so
+	cCaller <-.-> libutilsx9.so
 	cCaller <-.-> cppWrapper
 	cCaller <-.-> cppHelloWorld
 	cppWrapper <--> cppClass
@@ -24,7 +24,7 @@ flowchart LR
 ```mermaid
 flowchart LR
 	cppCaller[cppCaller]
-	libutilx9.so[libutilx9.so]
+	libutilsx9.so[libutilsx9.so]
 	libxxx.a[libxxx.a]
 
 	subgraph libxxx.a
@@ -34,7 +34,7 @@ flowchart LR
 		cppHelloWorld_org
 	end
 
-	cppCaller <-.-> libutilx9.so
+	cppCaller <-.-> libutilsx9.so
 	cppCaller <-.-> cppHelloWorld
 	cppCaller <-.-> cppHelloWorld_org
 	cppCaller <-.-> cppClass
@@ -43,7 +43,7 @@ flowchart LR
 ```
 
 # 2. Depend on
-#### - [utilx9](https://github.com/lankahsu520/utilx9)
+## - [utilsX9](https://github.com/lankahsu520/utilsX9)
 
 # 3. Current Status
 
@@ -52,16 +52,10 @@ flowchart LR
 
 # 4. Build
 ```bash
-$ cd /work/codebase/lankahsu520/utilx9
-$ . confs/simple_x86.conf
-$ make; make install
-$ export LD_LIBRARY_PATH=`pwd`:$LD_LIBRARY_PATH
-
-$ cd /work/codebase/lankahsu520/CvsCPPmixer
 $ make
 ```
 # 5. Example or Usage
-#### - cCaller - c all cpp
+## - cCaller - c all cpp
 ```bash
 $ ./cCaller
 [343717/343717] app_loop:56 - (pid: 0)
@@ -73,7 +67,7 @@ $ ./cCaller
 [343717/343717] main:181 - Bye-Bye !!!
 ```
 
-#### - cppCaller - cpp call c
+## - cppCaller - cpp call c
 ```bash
 $ ./cppCaller
 [cppHelloWorld] Hello world - CPP !!!
@@ -99,10 +93,7 @@ $ ./cppCaller
 
 ```
 
-# 6. License
-> CvsCPPmixer is under the New BSD License (BSD-3-Clause).
-
-# 7. Documentation
+# 6. Documentation
 
 ```mermaid
 flowchart LR
@@ -133,11 +124,29 @@ flowchart LR
 # Appendix
 
 # I. Study
-- [Mixing C and C++ Code in the Same Program](https://www.oracle.com/technical-resources/articles/it-infrastructure/mixing-c-and-cplusplus.html)
-- ~~[How to mix C and C++](https://isocpp.org/wiki/faq/mixing-c-and-cpp)~~
-- [make - 8.3 Functions for File Names](https://www.gnu.org/software/make/manual/html_node/File-Name-Functions.html)
-- [C 呼叫 C++ 函式的方法](http://www.huoschen.idv.tw/blog/programming/c-calling-c++-functions/)
-- [name mangling](https://zh.wikipedia.org/zh-tw/名字修饰)
-- [C++项目文件组织一般形式](https://www.ansicheng.com/cpp/cpp-project-file-hierarchy-form)
+## I.1. [Mixing C and C++ Code in the Same Program](https://www.oracle.com/technical-resources/articles/it-infrastructure/mixing-c-and-cplusplus.html)
+
+## I.2. ~~[How to mix C and C++](https://isocpp.org/wiki/faq/mixing-c-and-cpp)~~
+
+## I.3. [make - 8.3 Functions for File Names](https://www.gnu.org/software/make/manual/html_node/File-Name-Functions.html)
+
+## I.4. [C 呼叫 C++ 函式的方法](http://www.huoschen.idv.tw/blog/programming/c-calling-c++-functions/)
+
+## I.5. [name mangling](https://zh.wikipedia.org/zh-tw/名字修饰)
+
+## I.6. [C++项目文件组织一般形式](https://www.ansicheng.com/cpp/cpp-project-file-hierarchy-form)
 
 # II. Debug
+
+# III. Glossary
+
+# IV. Tool Usage
+
+# Author
+
+> Created and designed by [Lanka Hsu](lankahsu@gmail.com).
+
+# License
+
+> [CvsCPPmixer](https://github.com/lankahsu520/CvsCPPmixer) is under the New BSD License (BSD-3-Clause).
+
